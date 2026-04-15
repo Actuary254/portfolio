@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="logo">Gideon Kiarie</div>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Turning Data into Intelligent Solutions</h1>
+    <p>Machine Learning • Data Analysis • AI Systems</p>
+    <a href="#project-request" class="btn">Start Your Project</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>My Services</h2>
+
+  <div class="card">
+  <i data-lucide="bar-chart"></i>
+  <h3>Data Analysis</h3>
+  <p>Insights from complex datasets.</p>
+</div>
+
+<div class="card">
+  <i data-lucide="cpu"></i>
+  <h3>Machine Learning</h3>
+  <p>Predictive models & AI systems.</p>
+</div>
+
+<div class="card">
+  <i data-lucide="database"></i>
+  <h3>Data Engineering</h3>
+  <p>Clean, structured, scalable data pipelines.</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="dark">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+    I'm Gideon Kiarie, a Data Scientist passionate about building intelligent
+    systems that solve real-world problems. I specialize in machine learning,
+    computer vision, and data-driven decision-making.
+</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <div class="card project-card">
+      <img src="assets/breast1.jpg" alt="Breast Cancer AI">
+      <h3>Breast Cancer Risk Prediction AI</h3>
+      <p>
+        AI-powered mammogram analysis tool that helps predict the risk
+        of breast cancer before it surfaces using deep learning models.
+      </p>
+    </div>
+
+    <div class="card project-card">
+      <img src="assets/accident1.jpg" alt="Damage Detection AI">
+      <h3>Vehicle Damage Assessment AI</h3>
+      <p>
+        Computer vision system that analyzes accident images and predicts
+        repair costs for faster insurance processing.
+      </p>
+    </div>
+
+    <div class="card project-card">
+      <img src="assets/claim1.png" alt="Insurance AI">
+      <h3>Insurance Claim Analysis AI</h3>
+      <p>
+        Intelligent system that automates claim verification, detects fraud,
+        and speeds up approval workflows.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECT REQUEST -->
+<section id="project-request">
+  <h2>Start Your Project</h2>
+
+  <form id="projectForm">
+
+    <input type="text" id="name" placeholder="Your Name" required>
+
+    <input type="email" id="email" placeholder="Your Email" required>
+
+    <select id="service" required>
+      <option value="">Select Service</option>
+      <option value="Data Science">Data Science</option>
+      <option value="Machine Learning">Machine Learning</option>
+      <option value="Deep Learning">Deep Learning</option>
+      <option value="Financial Analysis">Financial Analysis</option>
+      <option value="Data Engineering">Data Engineering</option>
+      <option value="AI Automation">AI Automation</option>
+    </select>
+
+    <textarea id="details" placeholder="Describe your project..." required></textarea>
+
+    <div class="project-buttons">
+      <button type="button" onclick="sendEmail()">Send via Email</button>
+      <button type="button" onclick="sendWhatsApp()">Send via WhatsApp</button>
+    </div>
+
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark">
+  <h2>Contact Me</h2>
+
+  <div class="contact-links">
+
+    <!-- Email -->
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kiariegideon72@gmail.com" target="_blank">
+      <i data-lucide="mail"></i>
+      <span>kiariegideon72@gmail.com</span>
+    </a>
+
+    <!-- WhatsApp -->
+    <a 
+      href="https://wa.me/254796926575?text=Hi%20Gideon%2C%20I%20would%20like%20to%20work%20with%20you"
+      target="_blank"
+      class="contact-item"
+    >
+      <i data-lucide="message-circle"></i>
+      <span>+254 796 926 575</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Gideon Kiarie. Data Science & AI.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
